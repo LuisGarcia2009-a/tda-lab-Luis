@@ -63,7 +63,6 @@ Actualmente sigue en el espacio enviando datos. Información sobre [Voyager 1 en
 | Años de viaje |  LLEVA 49 AÑOS |
 
 ![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
-*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
 
 **Mi Disco de Oro 2026**
 
