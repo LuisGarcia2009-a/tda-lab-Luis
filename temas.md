@@ -66,7 +66,7 @@ Actualmente sigue en el espacio enviando datos. Información sobre [Voyager 1 en
 
 **Mi Disco de Oro 2026**
 
-- **Lo que pondría:** HIPNO DE ESPAÑA
+- **Lo que pondría:** Anotop At
 - **En qué idioma:** ESPAÑOL
 - **En qué formato:** AUDIO
 
