@@ -47,6 +47,32 @@ Imagen: Autor: Margaret Sarah Carpenter, [Wikimedia Commons](https://commons.wik
 
 ---
 
+### 27/11 · Voyager 1
+
+Fue lanzada por la NASA en 1977, es el objeto que ha fabricado el humano que mas lejos ha llegado fuera de la tierra.
+Su misión original era estudiar Júpiter y Saturno pero tras completar ese objetivo se le mando de vuelta al espacio para que 
+escaneara todos los planetas del sistema solar y luego se le lanzo al espacio profundo para que recopilara información variada.
+Actualmente sigue en el espacio enviando datos. Información sobre [Voyager 1 en Wikipedia](https://es.wikipedia.org/wiki/Voyager_1)
+
+| Dato | Voyager 1 |
+|---|---|
+| Lanzamiento | 5 DE SEPTIEMBRE DE 1977 |
+| Distancia a la Tierra |  25.917 MILLONES DE KILÓMETROS |
+| Velocidad | 61.000 KM/H |
+| Lo que tarda su señal en llegar | 24 HORAS |
+| Años de viaje |  LLEVA 49 AÑOS |
+
+![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
+*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
+
+**Mi Disco de Oro 2026**
+
+- **Lo que pondría:** HIPNO DE ESPAÑA
+- **En qué idioma:** ESPAÑOL
+- **En qué formato:** AUDIO
+
+---
+
 
 
 
