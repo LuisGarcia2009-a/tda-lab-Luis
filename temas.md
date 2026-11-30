@@ -62,7 +62,7 @@ Actualmente sigue en el espacio enviando datos. Información sobre [Voyager 1 en
 | Lo que tarda su señal en llegar | 24 HORAS |
 | Años de viaje |  LLEVA 49 AÑOS |
 
-![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
+![DESCRIPCIÓN CORTA](capturas/Voyager.jfif){: width="300"}
 
 **Mi Disco de Oro 2026**
 
